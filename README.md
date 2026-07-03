@@ -2,7 +2,11 @@
 
 ## Project Overview
 
-This project contains automated end-to-end tests for the Sauce Demo website using Playwright with JavaScript.
+This project contains an automated end-to-end test suite for the Sauce Demo application using **Playwright** with **JavaScript**.
+
+The assignment covers login validation, cart functionality, product sorting, checkout flow, and checkout form validation.
+
+---
 
 ## Technologies Used
 
@@ -10,9 +14,20 @@ This project contains automated end-to-end tests for the Sauce Demo website usin
 * JavaScript
 * Node.js
 
+---
+
+## Prerequisites
+
+Before running the project, ensure the following are installed:
+
+* Node.js
+* npm
+
+---
+
 ## Project Structure
 
-```
+```text
 tests/
 ├── login.spec.js
 ├── cart.spec.js
@@ -20,7 +35,13 @@ tests/
 
 bug-reports/
 └── bug-report.md
+
+.github/
+└── workflows/
+    └── playwright.yml
 ```
+
+---
 
 ## Installation
 
@@ -30,7 +51,7 @@ Clone the repository:
 git clone <repository-url>
 ```
 
-Install dependencies:
+Install project dependencies:
 
 ```bash
 npm install
@@ -42,9 +63,11 @@ Install Playwright browsers:
 npx playwright install
 ```
 
-## Running Tests
+---
 
-Run all tests:
+## Running the Tests
+
+Run the complete test suite:
 
 ```bash
 npx playwright test
@@ -62,17 +85,44 @@ View the HTML report:
 npx playwright show-report
 ```
 
-## Test Coverage
+---
 
-* Successful Login
-* Invalid Password Login
-* Locked User Login
-* Add Two Products to Cart
-* Remove Product from Cart
-* Sort Products by Price (Low to High)
-* Complete Checkout
-* Checkout Validation
+## Automated Test Coverage
 
-## Bug Reports
+The project includes automated tests for the following scenarios:
 
-Bug reports are available in the `bug-reports` folder.
+* Successful login using `standard_user`
+* Failed login using an incorrect password
+* Login attempt using `locked_out_user`
+* Add two products to the shopping cart
+* Remove a product from the shopping cart
+* Verify products are sorted by **Price (Low to High)**
+* Complete the full checkout process
+* Validate required checkout fields
+
+---
+
+## Manual Testing
+
+Manual exploratory testing was performed using:
+
+* `problem_user`
+* `performance_glitch_user`
+
+The identified issues are documented in:
+
+```text
+bug-reports/bug-report.md
+```
+
+---
+
+## Bonus Task
+
+A GitHub Actions workflow (`playwright.yml`) has been included to automatically execute the Playwright test suite on GitHub.
+
+---
+
+## Browser Used
+
+The automated tests were developed and executed using the Chromium browser.

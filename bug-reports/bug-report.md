@@ -1,63 +1,88 @@
-# Bug Report 1
+# Bug Reports
 
-## Title
+## Bug ID: BUG-001
+
+### Title
 
 Incorrect product images displayed for `problem_user`
 
-## Severity
+### Severity
 
 Medium
 
-## Environment
+### Environment
 
 * Website: https://www.saucedemo.com/
-* Browser: Chromium (Playwright)
+* Browser: Chromium
 * User: `problem_user`
 
-## Steps to Reproduce
+### Preconditions
+
+* User is on the Sauce Demo login page.
+
+### Steps to Reproduce
 
 1. Open the Sauce Demo website.
-2. Log in using `problem_user` with password `secret_sauce`.
+2. Log in using:
+
+   * Username: `problem_user`
+   * Password: `secret_sauce`
 3. Navigate to the Products page.
-4. Observe the product images.
+4. Observe the product images displayed for each item.
 
-## Expected Result
+### Expected Result
 
-Each product should display its correct image.
+Each product should display its correct image corresponding to its product name and description.
 
-## Actual Result
+### Actual Result
 
-Some product images are incorrect or duplicated and do not match the product they represent.
+Some product images are incorrect or duplicated, causing a mismatch between the product and its displayed image.
+
+### Severity Justification
+
+The issue does not prevent users from purchasing products but negatively impacts the user experience and may confuse customers.
 
 ---
 
-# Bug Report 2
+## Bug ID: BUG-002
 
-## Title
+### Title
 
-Application experiences significant performance delays for `performance_glitch_user`
+Application responds slowly for `performance_glitch_user`
 
-## Severity
+### Severity
 
 Medium
 
-## Environment
+### Environment
 
 * Website: https://www.saucedemo.com/
-* Browser: Chromium (Playwright)
+* Browser: Chromium
 * User: `performance_glitch_user`
 
-## Steps to Reproduce
+### Preconditions
+
+* User is on the Sauce Demo login page.
+
+### Steps to Reproduce
 
 1. Open the Sauce Demo website.
-2. Log in using `performance_glitch_user` with password `secret_sauce`.
+2. Log in using:
+
+   * Username: `performance_glitch_user`
+   * Password: `secret_sauce`
 3. Navigate through the application.
-4. Add products to the cart and proceed through checkout.
+4. Add products to the cart.
+5. Proceed through the checkout process.
 
-## Expected Result
+### Expected Result
 
-Pages should load within a reasonable time and user interactions should respond promptly.
+Pages and user interactions should respond within a reasonable time.
 
-## Actual Result
+### Actual Result
 
-Login, product loading, page navigation, and checkout exhibit noticeable delays, making the application feel slow and affecting the user experience.
+The application experiences noticeable delays during login, page loading, product loading, and checkout, resulting in a poor user experience.
+
+### Severity Justification
+
+Although functionality is not broken, the slow response time significantly affects usability and overall application performance.
